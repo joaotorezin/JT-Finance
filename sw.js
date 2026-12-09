@@ -1,6 +1,6 @@
 // JT Finance — service worker: permite abrir o app sem internet.
 // Estratégia: tenta a rede primeiro (para pegar atualizações) e usa a cópia guardada se estiver offline.
-const CACHE = 'jt-finance-v2'
+const CACHE = 'jt-finance-v3'
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png']
 
 self.addEventListener('install', e => {
